@@ -166,6 +166,7 @@ class _StatusBadge extends StatelessWidget {
       TaskStatus.downloading => ('Downloading', Colors.orange),
       TaskStatus.converting => ('Converting', Colors.purple),
       TaskStatus.completed => ('Done', Colors.green),
+      TaskStatus.splitting => ('Splitting', Colors.teal),
       TaskStatus.error => ('Error', Colors.red),
     };
 
